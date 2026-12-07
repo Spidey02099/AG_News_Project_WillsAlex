@@ -1,0 +1,85 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "mode": "zero-shot",
+    "n": 500,
+    "accuracy": 0.75,
+    "macro_precision": 0.7877824294049474,
+    "macro_recall": 0.75,
+    "macro_f1": 0.749767366207431,
+    "invalid_predictions": 12,
+    "total_inference_seconds": 81.28692746162415,
+    "average_inference_seconds": 0.1625738549232483,
+    "seed": 42,
+    "max_new_tokens": 12,
+    "few_shot_examples": [],
+    "classification_report": {
+        "World": {
+            "precision": 0.7372262773722628,
+            "recall": 0.808,
+            "f1-score": 0.7709923664122138,
+            "support": 125.0
+        },
+        "Sports": {
+            "precision": 0.9596774193548387,
+            "recall": 0.952,
+            "f1-score": 0.9558232931726908,
+            "support": 125.0
+        },
+        "Business": {
+            "precision": 0.6234567901234568,
+            "recall": 0.808,
+            "f1-score": 0.7038327526132405,
+            "support": 125.0
+        },
+        "Sci/Tech": {
+            "precision": 0.8307692307692308,
+            "recall": 0.432,
+            "f1-score": 0.5684210526315789,
+            "support": 125.0
+        },
+        "micro avg": {
+            "precision": 0.7684426229508197,
+            "recall": 0.75,
+            "f1-score": 0.7591093117408907,
+            "support": 500.0
+        },
+        "macro avg": {
+            "precision": 0.7877824294049474,
+            "recall": 0.75,
+            "f1-score": 0.749767366207431,
+            "support": 500.0
+        },
+        "weighted avg": {
+            "precision": 0.7877824294049472,
+            "recall": 0.75,
+            "f1-score": 0.749767366207431,
+            "support": 500.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            101,
+            3,
+            6,
+            9
+        ],
+        [
+            5,
+            119,
+            1,
+            0
+        ],
+        [
+            22,
+            0,
+            101,
+            2
+        ],
+        [
+            9,
+            2,
+            54,
+            54
+        ]
+    ]
+}

@@ -1,0 +1,17 @@
+model_name,category_name,precision_percent,recall_percent
+Qwen Four-shot,Business,58.09,63.2
+Qwen Four-shot,Sci/Tech,85.29,23.2
+Qwen Four-shot,Sports,97.2,83.2
+Qwen Four-shot,World,53.21,92.8
+Qwen LoRA,Business,91.13,90.4
+Qwen LoRA,Sci/Tech,91.2,91.2
+Qwen LoRA,Sports,98.41,99.2
+Qwen LoRA,World,92.0,92.0
+Qwen Zero-shot,Business,62.35,80.8
+Qwen Zero-shot,Sci/Tech,83.08,43.2
+Qwen Zero-shot,Sports,95.97,95.2
+Qwen Zero-shot,World,73.72,80.8
+TF-IDF + Logistic Regression,Business,92.74,92.0
+TF-IDF + Logistic Regression,Sci/Tech,92.68,91.2
+TF-IDF + Logistic Regression,Sports,98.4,98.4
+TF-IDF + Logistic Regression,World,89.84,92.0

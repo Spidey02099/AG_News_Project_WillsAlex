@@ -1,0 +1,32 @@
+{
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "fine_tuning_method": "LoRA",
+    "training_examples": 4000,
+    "examples_per_category": 1000,
+    "epochs": 1,
+    "batch_size": 1,
+    "gradient_accumulation": 8,
+    "learning_rate": 0.0002,
+    "max_sequence_length": 384,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+    ],
+    "seed": 42,
+    "training_loss": [
+        0.094
+    ],
+    "trainable_parameters": 9232384,
+    "total_parameters": 1552946688,
+    "trainable_percentage": 0.5945,
+    "training_completed": true,
+    "metrics_note": "Training duration and peak GPU memory were not recovered after the JSON serialization error."
+}

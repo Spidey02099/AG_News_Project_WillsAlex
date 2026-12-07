@@ -1,0 +1,19 @@
+model_name,predicted_category,prediction_count
+Qwen Four-shot,World,218
+Qwen Four-shot,Business,136
+Qwen Four-shot,Sports,107
+Qwen Four-shot,Sci/Tech,34
+Qwen Four-shot,INVALID,5
+Qwen LoRA,Sports,126
+Qwen LoRA,World,125
+Qwen LoRA,Sci/Tech,125
+Qwen LoRA,Business,124
+Qwen Zero-shot,Business,162
+Qwen Zero-shot,World,137
+Qwen Zero-shot,Sports,124
+Qwen Zero-shot,Sci/Tech,65
+Qwen Zero-shot,INVALID,12
+TF-IDF + Logistic Regression,World,128
+TF-IDF + Logistic Regression,Sports,125
+TF-IDF + Logistic Regression,Business,124
+TF-IDF + Logistic Regression,Sci/Tech,123

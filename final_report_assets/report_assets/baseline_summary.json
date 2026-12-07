@@ -1,0 +1,13 @@
+{
+    "experiment": "Baseline 1 - TF-IDF + Logistic Regression",
+    "dataset": "AG News",
+    "training_examples": 120000,
+    "testing_examples": 7600,
+    "accuracy": 0.924078947368421,
+    "macro_precision": 0.9240054707452974,
+    "macro_recall": 0.9240789473684211,
+    "macro_f1": 0.9239737108470208,
+    "weighted_f1": 0.9239737108470208,
+    "training_time_seconds": 192.88518118858337,
+    "prediction_time_seconds": 0.6205596923828125
+}

@@ -1,0 +1,54 @@
+DATABASE SCHEMA AND VALIDATION
+
+
+TABLE: dim_article
+(0, 'article_id', 'INTEGER', 0, None, 1)
+(1, 'title', 'TEXT', 0, None, 0)
+(2, 'description', 'TEXT', 0, None, 0)
+(3, 'article_text', 'TEXT', 0, None, 0)
+(4, 'dataset_name', 'TEXT', 1, None, 0)
+(5, 'dataset_split', 'TEXT', 1, None, 0)
+RECORD COUNT: 500
+
+TABLE: dim_category
+(0, 'category_id', 'INTEGER', 0, None, 1)
+(1, 'category_name', 'TEXT', 1, None, 0)
+RECORD COUNT: 4
+
+TABLE: dim_model
+(0, 'model_id', 'INTEGER', 0, None, 1)
+(1, 'model_name', 'TEXT', 1, None, 0)
+(2, 'model_type', 'TEXT', 1, None, 0)
+(3, 'prompting_strategy', 'TEXT', 0, None, 0)
+RECORD COUNT: 4
+
+TABLE: fact_classification
+(0, 'classification_id', 'INTEGER', 0, None, 1)
+(1, 'article_id', 'INTEGER', 1, None, 0)
+(2, 'actual_category_id', 'INTEGER', 1, None, 0)
+(3, 'predicted_category_id', 'INTEGER', 0, None, 0)
+(4, 'model_id', 'INTEGER', 1, None, 0)
+(5, 'correct', 'INTEGER', 1, None, 0)
+(6, 'inference_seconds', 'REAL', 0, None, 0)
+RECORD COUNT: 2000
+
+TABLE: sqlite_sequence
+(0, 'name', '', 0, None, 0)
+(1, 'seq', '', 0, None, 0)
+RECORD COUNT: 1
+
+FOREIGN KEY DEFINITIONS
+
+dim_article
+
+dim_category
+
+dim_model
+
+fact_classification
+(0, 0, 'dim_model', 'model_id', 'model_id', 'NO ACTION', 'NO ACTION', 'NONE')
+(1, 0, 'dim_category', 'predicted_category_id', 'category_id', 'NO ACTION', 'NO ACTION', 'NONE')
+(2, 0, 'dim_category', 'actual_category_id', 'category_id', 'NO ACTION', 'NO ACTION', 'NONE')
+(3, 0, 'dim_article', 'article_id', 'article_id', 'NO ACTION', 'NO ACTION', 'NONE')
+
+sqlite_sequence

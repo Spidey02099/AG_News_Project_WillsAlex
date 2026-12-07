@@ -1,0 +1,17 @@
+model_name,category_name,actual_articles,correct_predictions,recall_percent
+Qwen Four-shot,Business,125,79,63.2
+Qwen Four-shot,Sci/Tech,125,29,23.2
+Qwen Four-shot,Sports,125,104,83.2
+Qwen Four-shot,World,125,116,92.8
+Qwen LoRA,Business,125,113,90.4
+Qwen LoRA,Sci/Tech,125,114,91.2
+Qwen LoRA,Sports,125,124,99.2
+Qwen LoRA,World,125,115,92.0
+Qwen Zero-shot,Business,125,101,80.8
+Qwen Zero-shot,Sci/Tech,125,54,43.2
+Qwen Zero-shot,Sports,125,119,95.2
+Qwen Zero-shot,World,125,101,80.8
+TF-IDF + Logistic Regression,Business,125,115,92.0
+TF-IDF + Logistic Regression,Sci/Tech,125,114,91.2
+TF-IDF + Logistic Regression,Sports,125,123,98.4
+TF-IDF + Logistic Regression,World,125,115,92.0

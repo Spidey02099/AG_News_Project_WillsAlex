@@ -1,0 +1,44 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "evaluation_sample_size": 500,
+    "accuracy": 0.934,
+    "classification_report": {
+        "Business": {
+            "precision": 0.9274193548387096,
+            "recall": 0.92,
+            "f1-score": 0.9236947791164659,
+            "support": 125.0
+        },
+        "Sci/Tech": {
+            "precision": 0.926829268292683,
+            "recall": 0.912,
+            "f1-score": 0.9193548387096775,
+            "support": 125.0
+        },
+        "Sports": {
+            "precision": 0.984,
+            "recall": 0.984,
+            "f1-score": 0.984,
+            "support": 125.0
+        },
+        "World": {
+            "precision": 0.8984375,
+            "recall": 0.92,
+            "f1-score": 0.9090909090909092,
+            "support": 125.0
+        },
+        "accuracy": 0.934,
+        "macro avg": {
+            "precision": 0.9341715307828482,
+            "recall": 0.9339999999999999,
+            "f1-score": 0.9340351317292631,
+            "support": 500.0
+        },
+        "weighted avg": {
+            "precision": 0.9341715307828481,
+            "recall": 0.934,
+            "f1-score": 0.9340351317292631,
+            "support": 500.0
+        }
+    }
+}

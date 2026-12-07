@@ -1,0 +1,102 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "mode": "few-shot",
+    "n": 500,
+    "accuracy": 0.656,
+    "macro_precision": 0.7344740594943285,
+    "macro_recall": 0.656,
+    "macro_f1": 0.6357701056690607,
+    "invalid_predictions": 5,
+    "total_inference_seconds": 129.34850335121155,
+    "average_inference_seconds": 0.25869700670242307,
+    "seed": 42,
+    "max_new_tokens": 12,
+    "few_shot_examples": [
+        {
+            "category": "World",
+            "text": "Explosion Rocks Baghdad Neighborhood. BAGHDAD, Iraq, August 24 -- A car bomb exploded near the gate of a US-funded Iraqi television network in Baghdad on Tuesday, killing at least two people and wounding two others, authorities and witnesses said."
+        },
+        {
+            "category": "Sports",
+            "text": "Second Andre win in a row boosts US gold medal hopes. Andre Dirrell, fighting with a tattoo of his grandfather #39;s face on his back, assured the United States of at least two boxing medals Wednesday by narrowly beating Cuba #39;s Yordani Despaigne to advance to the Olympic middleweight semifinals."
+        },
+        {
+            "category": "Business",
+            "text": "US house sales fall in July. Sales of non-new houses in the US fell last month but still exceeded analyst forecasts."
+        },
+        {
+            "category": "Sci/Tech",
+            "text": "Gartner optimistic about chip numbers. But that optimism isn #39;t matched by Infineon, which said that while the market worldwide remains buoyant, the US is a special case and cautioned that growth might not be as strong as it expected."
+        }
+    ],
+    "classification_report": {
+        "World": {
+            "precision": 0.5321100917431193,
+            "recall": 0.928,
+            "f1-score": 0.6763848396501457,
+            "support": 125.0
+        },
+        "Sports": {
+            "precision": 0.9719626168224299,
+            "recall": 0.832,
+            "f1-score": 0.896551724137931,
+            "support": 125.0
+        },
+        "Business": {
+            "precision": 0.5808823529411765,
+            "recall": 0.632,
+            "f1-score": 0.6053639846743295,
+            "support": 125.0
+        },
+        "Sci/Tech": {
+            "precision": 0.8529411764705882,
+            "recall": 0.232,
+            "f1-score": 0.36477987421383645,
+            "support": 125.0
+        },
+        "micro avg": {
+            "precision": 0.6626262626262627,
+            "recall": 0.656,
+            "f1-score": 0.6592964824120604,
+            "support": 500.0
+        },
+        "macro avg": {
+            "precision": 0.7344740594943285,
+            "recall": 0.656,
+            "f1-score": 0.6357701056690607,
+            "support": 500.0
+        },
+        "weighted avg": {
+            "precision": 0.7344740594943284,
+            "recall": 0.656,
+            "f1-score": 0.6357701056690608,
+            "support": 500.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            116,
+            2,
+            2,
+            4
+        ],
+        [
+            21,
+            104,
+            0,
+            0
+        ],
+        [
+            45,
+            0,
+            79,
+            1
+        ],
+        [
+            36,
+            1,
+            55,
+            29
+        ]
+    ]
+}

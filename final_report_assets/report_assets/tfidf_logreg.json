@@ -1,0 +1,53 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "training_examples": 120000,
+    "testing_examples": 7600,
+    "accuracy": 0.924078947368421,
+    "macro_precision": 0.9240054707452974,
+    "macro_recall": 0.9240789473684211,
+    "macro_f1": 0.9239737108470208,
+    "weighted_precision": 0.9240054707452974,
+    "weighted_recall": 0.924078947368421,
+    "weighted_f1": 0.9239737108470208,
+    "training_time_seconds": 192.88518118858337,
+    "prediction_time_seconds": 0.6205596923828125,
+    "classification_report": {
+        "Business": {
+            "precision": 0.896351136964569,
+            "recall": 0.8921052631578947,
+            "f1-score": 0.8942231601160644,
+            "support": 1900.0
+        },
+        "Sci/Tech": {
+            "precision": 0.9025534132360604,
+            "recall": 0.911578947368421,
+            "f1-score": 0.907043728724797,
+            "support": 1900.0
+        },
+        "Sports": {
+            "precision": 0.9597523219814241,
+            "recall": 0.9789473684210527,
+            "f1-score": 0.969254820218864,
+            "support": 1900.0
+        },
+        "World": {
+            "precision": 0.937365010799136,
+            "recall": 0.9136842105263158,
+            "f1-score": 0.9253731343283581,
+            "support": 1900.0
+        },
+        "accuracy": 0.924078947368421,
+        "macro avg": {
+            "precision": 0.9240054707452974,
+            "recall": 0.9240789473684211,
+            "f1-score": 0.9239737108470208,
+            "support": 7600.0
+        },
+        "weighted avg": {
+            "precision": 0.9240054707452974,
+            "recall": 0.924078947368421,
+            "f1-score": 0.9239737108470208,
+            "support": 7600.0
+        }
+    }
+}

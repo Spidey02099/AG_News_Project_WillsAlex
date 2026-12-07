@@ -1,0 +1,79 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "method": "LoRA fine-tuning",
+    "adapter": "/home/jovyan/ag_news_project/models/qwen_lora_agnews",
+    "n": 500,
+    "accuracy": 0.932,
+    "macro_precision": 0.9318543266769073,
+    "macro_recall": 0.9319999999999999,
+    "macro_f1": 0.9319195827133233,
+    "invalid_predictions": 0,
+    "total_inference_seconds": 114.56750011444092,
+    "average_inference_seconds": 0.22913500022888184,
+    "max_new_tokens": 12,
+    "classification_report": {
+        "World": {
+            "precision": 0.92,
+            "recall": 0.92,
+            "f1-score": 0.92,
+            "support": 125.0
+        },
+        "Sports": {
+            "precision": 0.9841269841269841,
+            "recall": 0.992,
+            "f1-score": 0.9880478087649401,
+            "support": 125.0
+        },
+        "Business": {
+            "precision": 0.9112903225806451,
+            "recall": 0.904,
+            "f1-score": 0.9076305220883534,
+            "support": 125.0
+        },
+        "Sci/Tech": {
+            "precision": 0.912,
+            "recall": 0.912,
+            "f1-score": 0.912,
+            "support": 125.0
+        },
+        "accuracy": 0.932,
+        "macro avg": {
+            "precision": 0.9318543266769073,
+            "recall": 0.9319999999999999,
+            "f1-score": 0.9319195827133233,
+            "support": 500.0
+        },
+        "weighted avg": {
+            "precision": 0.9318543266769073,
+            "recall": 0.932,
+            "f1-score": 0.9319195827133234,
+            "support": 500.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            115,
+            2,
+            3,
+            5
+        ],
+        [
+            0,
+            124,
+            1,
+            0
+        ],
+        [
+            6,
+            0,
+            113,
+            6
+        ],
+        [
+            4,
+            0,
+            7,
+            114
+        ]
+    ]
+}

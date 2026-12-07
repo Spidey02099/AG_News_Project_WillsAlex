@@ -1,0 +1,57 @@
+model_name,actual_category,predicted_category,article_count
+Qwen Four-shot,World,World,116
+Qwen Four-shot,Sports,Sports,104
+Qwen Four-shot,Business,Business,79
+Qwen Four-shot,Sci/Tech,Business,55
+Qwen Four-shot,Business,World,45
+Qwen Four-shot,Sci/Tech,World,36
+Qwen Four-shot,Sci/Tech,Sci/Tech,29
+Qwen Four-shot,Sports,World,21
+Qwen Four-shot,Sci/Tech,INVALID,4
+Qwen Four-shot,World,Sci/Tech,4
+Qwen Four-shot,World,Business,2
+Qwen Four-shot,World,Sports,2
+Qwen Four-shot,Business,Sci/Tech,1
+Qwen Four-shot,Sci/Tech,Sports,1
+Qwen Four-shot,World,INVALID,1
+Qwen LoRA,Sports,Sports,124
+Qwen LoRA,World,World,115
+Qwen LoRA,Sci/Tech,Sci/Tech,114
+Qwen LoRA,Business,Business,113
+Qwen LoRA,Sci/Tech,Business,7
+Qwen LoRA,Business,Sci/Tech,6
+Qwen LoRA,Business,World,6
+Qwen LoRA,World,Sci/Tech,5
+Qwen LoRA,Sci/Tech,World,4
+Qwen LoRA,World,Business,3
+Qwen LoRA,World,Sports,2
+Qwen LoRA,Sports,Business,1
+Qwen Zero-shot,Sports,Sports,119
+Qwen Zero-shot,Business,Business,101
+Qwen Zero-shot,World,World,101
+Qwen Zero-shot,Sci/Tech,Business,54
+Qwen Zero-shot,Sci/Tech,Sci/Tech,54
+Qwen Zero-shot,Business,World,22
+Qwen Zero-shot,Sci/Tech,World,9
+Qwen Zero-shot,World,Sci/Tech,9
+Qwen Zero-shot,Sci/Tech,INVALID,6
+Qwen Zero-shot,World,INVALID,6
+Qwen Zero-shot,World,Business,6
+Qwen Zero-shot,Sports,World,5
+Qwen Zero-shot,World,Sports,3
+Qwen Zero-shot,Business,Sci/Tech,2
+Qwen Zero-shot,Sci/Tech,Sports,2
+Qwen Zero-shot,Sports,Business,1
+TF-IDF + Logistic Regression,Sports,Sports,123
+TF-IDF + Logistic Regression,Business,Business,115
+TF-IDF + Logistic Regression,World,World,115
+TF-IDF + Logistic Regression,Sci/Tech,Sci/Tech,114
+TF-IDF + Logistic Regression,Sci/Tech,World,7
+TF-IDF + Logistic Regression,Business,Sci/Tech,5
+TF-IDF + Logistic Regression,Business,World,5
+TF-IDF + Logistic Regression,World,Business,5
+TF-IDF + Logistic Regression,Sci/Tech,Business,4
+TF-IDF + Logistic Regression,World,Sci/Tech,3
+TF-IDF + Logistic Regression,World,Sports,2
+TF-IDF + Logistic Regression,Sports,Sci/Tech,1
+TF-IDF + Logistic Regression,Sports,World,1
